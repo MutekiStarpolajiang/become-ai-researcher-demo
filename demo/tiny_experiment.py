@@ -6,7 +6,7 @@
 
 用法:
     python demo/tiny_experiment.py
-    python demo/tiny_experiment.py --activation relu gelu --seeds 3 --steps 600
+    python demo/tiny_experiment.py --activation relu gelu tanh --seeds 3 --steps 600
 """
 import argparse
 import time
@@ -33,6 +33,9 @@ def act(name, z):
         out = 0.5 * z * (1.0 + t)
         grad = 0.5 * (1.0 + t) + 0.5 * z * (1.0 - t ** 2) * c * (1.0 + 3 * 0.044715 * z ** 2)
         return out, grad
+    if name == "tanh":
+        t = np.tanh(z)
+        return t, 1.0 - t ** 2
     raise ValueError(f"未知激活函数: {name}")
 
 
@@ -74,7 +77,7 @@ def train(activation, seed=0, steps=600, hidden=32, lr=0.05):
 
 def main():
     ap = argparse.ArgumentParser(description="tiny MLP 激活函数对比小实验")
-    ap.add_argument("--activation", nargs="+", default=["relu", "gelu"])
+    ap.add_argument("--activation", nargs="+", default=["relu", "gelu", "tanh"])
     ap.add_argument("--seeds", type=int, default=3)
     ap.add_argument("--steps", type=int, default=600)
     ap.add_argument("--hidden", type=int, default=32)

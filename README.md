@@ -62,6 +62,7 @@ python demo/tiny_experiment.py --activation relu gelu tanh --seeds 3 --steps 600
 |---|---|---|
 | relu | 见运行结果 | — |
 | gelu | 见运行结果 | — |
+| tanh | 见运行结果 | — |
 
 ## 启用 GitHub Actions（可选）
 
