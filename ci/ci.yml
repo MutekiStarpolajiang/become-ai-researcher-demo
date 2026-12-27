@@ -1,0 +1,24 @@
+name: CI
+
+# 每次 push 和 Pull Request 时自动运行小实验，确认代码没坏。
+# 启用方法：在 GitHub 网页上新建 .github/workflows/ci.yml，粘贴本文件内容并提交。
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 安装依赖
+        run: pip install numpy
+
+      - name: 运行 5 秒小实验
+        run: python demo/tiny_experiment.py --seeds 2 --steps 200
