@@ -11,4 +11,4 @@
 ## 仓库入口
 
 - [仓库主页](https://github.com/MutekiStarpolajiang/become-ai-researcher-demo)
-- [Issue #1](https://github.com/MutekiStarpolajiang/become-ai-researcher-demo/issues/1) · [PR #1](https://github.com/MutekiStarpolajiang/become-ai-researcher-demo/pull/1) · [Release v0.1.0](https://github.com/MutekiStarpolajiang/become-ai-researcher-demo/releases/tag/v0.1.0)
+- [Issue #1](https://github.com/MutekiStarpolajiang/become-ai-researcher-demo/issues/1) · [PR #2](https://github.com/MutekiStarpolajiang/become-ai-researcher-demo/pull/2) · [Release v0.1.0](https://github.com/MutekiStarpolajiang/become-ai-researcher-demo/releases/tag/v0.1.0)
