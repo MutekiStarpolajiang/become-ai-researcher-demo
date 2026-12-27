@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 实验产物与大文件
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+data/
+outputs/
+
+# 编辑器与系统文件
+.vscode/
+.idea/
+.DS_Store
