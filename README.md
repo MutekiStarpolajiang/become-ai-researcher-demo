@@ -10,7 +10,7 @@
 |---|---|
 | Repository（仓库） | 你正在看的这个页面 |
 | README（项目门面） | 本文件 |
-| Commit（提交） | [提交历史](../../commits/main) 里的 6 次提交，每次只做一件事 |
+| Commit（提交） | [提交历史](../../commits/main) 里的每次提交只做一件事 |
 | Issue（任务 / 问题） | [#1 给小实验增加 tanh 激活对比](../../issues/1) |
 | Branch + Pull Request | [PR #2](../../pull/2)：从 `feature/add-tanh` 分支合并到 `main` |
 | Release（版本） | [v0.1.0](../../releases/tag/v0.1.0) |
